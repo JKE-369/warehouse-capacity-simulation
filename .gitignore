@@ -1,0 +1,6 @@
+# AnyLogic build output and caches
+bin/
+*.class
+.metadata/
+.DS_Store
+database/
