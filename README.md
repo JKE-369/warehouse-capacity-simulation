@@ -51,6 +51,3 @@ An independent replay of the data in Python supports this range: when bodies are
 2. Provide the case study data: either place the AnyLogic database files in a `database/` folder next to the model, or import the four source tables (see Data) via the model's database import settings.
 3. Run **Simulation** for a single capacity (default 67) or **ParametersVariation** for the capacity sweep and the cost chart.
 
-## Team
-
-Joel Kuriyen Elias, Anand Sajeev, Eziz Myradov and Ananya Udaya Kumar Dambe. Supervised by Prof. Dr.-Ing. Sebastian Grundstein.
